@@ -1,13 +1,14 @@
 {
  "ligue": "Ligue Bolt Action du club - saison 2026",
- "exported": "2026-11-18T10:15:53.262Z",
- "parties_jouees": 8,
+ "exported": "2026-12-08T11:04:35.800Z",
+ "parties_jouees": 9,
  "resume": [
   "M1 Ronde 1 — Tom vs Mark (Mozdok, vallée du Terek) : victoire de Mark",
   "M3 Ronde 1 — Vincent vs Sylvain (Fort du Roupel, ligne Metaxás) : victoire de Vincent",
   "M4 Ronde 1 — Alain vs Gaetan (Bir el Gubi) : victoire de Gaetan",
   "M5 Ronde 2 — Tom vs Brubru (Bir Hakeim) : victoire de Tom",
   "M7 Ronde 2 — Vincent vs Gaetan (Pont de Primosole, plaine de Catane) : victoire de Vincent",
+  "M12 Ronde 3 — Alain vs Brubru (Menton et pont Saint-Louis, massif de l'Authion) : victoire d'Alain",
   "M13 Ronde 4 — Tom vs Gaetan (Médenine, collines de Matmata) : victoire de Gaetan",
   "M14 Ronde 4 — Sandro vs Mark (Usine Barrikady, quartier des usines de Stalingrad) : victoire de Sandro",
   "M16 Ronde 4 — Alain vs Sylvain (Kalpáki, front Elaia — Kalamas) : victoire d'Alain"
@@ -68,6 +69,13 @@
    "pb": 3,
    "ga": 3,
    "pa": 9
+  },
+  "M12": {
+   "result": "A",
+   "ga": 5,
+   "pa": 5,
+   "gb": 5,
+   "pb": 5
   }
  }
 }
